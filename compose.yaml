@@ -1,0 +1,5 @@
+services:
+  bondsentry:
+    build:
+      context: .
+    command: ["python", "scripts/run_public_demo.py"]

@@ -1,0 +1,14 @@
+.git/
+.venv/
+.agents/
+__pycache__/
+*.py[cod]
+data/incoming/
+data/private/
+data/processed/
+reports/private/
+*.xlsx
+*.xls
+.env
+.env.*
+!.env.example

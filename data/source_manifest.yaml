@@ -1,0 +1,33 @@
+version: 1
+generated_by: scripts/inspect_phase_a.py
+sources:
+  - path: data/incoming/CBM-Listed-Mandatory-04-12-2025-to-04-01-2026.csv
+    sha256: 14c2281c600efbdb90b40f0eb74cef0dba2f91592828d2efc112d7745f7e5429
+    role: historical trade/settlement observations; not a security master
+    row_count: 3336
+    restricted_pending_permission: false
+  - path: data/incoming/Corporate_bond_report_03-Dec-2026.csv
+    sha256: 32484b708d74649f60608353c4c5f408b97f54fa0e3fe7a811b1df8c8b03e5ce
+    role: instrument-reference/details snapshot; sparse last-trade fields
+    row_count: 3705
+    restricted_pending_permission: false
+  - path: data/incoming/NSE EBP - Issuances-2024-2025-04-Dec-2026.csv
+    sha256: 528105edee45738a256b23758a688ff41224eceb26b7e20f0565b3824cf90101
+    role: primary issuance/bidding metadata; preserve issuance row and separate ISIN mapping
+    row_count: 434
+    restricted_pending_permission: false
+  - path: data/incoming/NSE EBP - Issuances-2025-2026-04-Dec-2026.csv
+    sha256: dc09e04d50c2bc1260492852ee185ab822d221897a14b3c8d6e464203176f509
+    role: primary issuance/bidding metadata; preserve issuance row and separate ISIN mapping
+    row_count: 493
+    restricted_pending_permission: false
+  - path: data/incoming/NSE EBP - Issuances-2026-2027-04-Dec-2026.csv
+    sha256: e5a36b34f7f75a5fedadbddc0e18ff0804c1d75d27d8c37c4519626db887efc4
+    role: primary issuance/bidding metadata; preserve issuance row and separate ISIN mapping
+    row_count: 360
+    restricted_pending_permission: false
+  - path: data/incoming/NSS ZCYC_2026-12-04 (1).xlsx
+    sha256: 8bd038a0291f28d791b130f3a5ef0d0bdc53121c38293cdc745e013e8ec0e3bc
+    role: restricted-pending-permission NSS parameter source; local research only
+    row_count: 2
+    restricted_pending_permission: true

@@ -1,0 +1,7 @@
+# Prototype engineering thresholds only; not regulatory or Yubi policy.
+min_effective_peer_count: 2.0
+warning_effective_peer_count: 3.0
+max_observation_age_days: 14
+max_weighted_dispersion: 0.015
+max_relative_price_sensitivity: 0.03
+max_relative_interval_width: 0.10

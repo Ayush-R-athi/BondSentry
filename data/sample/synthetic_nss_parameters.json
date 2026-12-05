@@ -1,0 +1,10 @@
+{
+  "beta0": 0.07,
+  "beta1": -0.01,
+  "beta2": 0.02,
+  "beta3": -0.005,
+  "tau1": 1.5,
+  "tau2": 4.0,
+  "is_synthetic": true,
+  "note": "Mathematical test parameters only; not market data or CCIL-derived."
+}

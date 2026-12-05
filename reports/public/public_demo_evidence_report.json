@@ -1,0 +1,542 @@
+{
+  "data_classification": "SYNTHETIC_ONLY",
+  "disclaimer": "SYNTHETIC DEMONSTRATION \u2014 NOT REAL MARKET VALUATION.",
+  "duration_seconds": 0.007086000056006014,
+  "evidence": {
+    "accrued_interest": 0.0,
+    "calibration": {
+      "nominal_coverage": 0.9,
+      "quantile": 0.0028228880763998213,
+      "sample_count": 200,
+      "valid": true,
+      "version": "synthetic-calibration-v1"
+    },
+    "configuration_hash": "45fc9249723ff2ea65e8d38015ae717a8655ad74edeb9c653ec52c1eb9ffd8bd",
+    "curve_version": "synthetic-nss-v1",
+    "decision_reasons": [
+      "STALE_MARKET_EVIDENCE"
+    ],
+    "decision_status": "WARNING",
+    "effective_peer_count": 7.898830761007066,
+    "estimated_spread": 0.01448208953164265,
+    "final_price": 988.8093631179397,
+    "inference_health": {
+      "dispersion": 0.0017019380973073278,
+      "effective_peer_count": 7.898830761007066,
+      "minimum_similarity": 0.6336098290659321,
+      "peer_age_days": 30,
+      "reasons": [
+        "STALE_PEER_EVIDENCE"
+      ],
+      "relative_interval_width": 0.018203314387493327,
+      "relative_peer_sensitivity": 0.00473984951903527,
+      "status": "WARNING"
+    },
+    "is_synthetic": true,
+    "model_version": "unified-synthetic-v1",
+    "peer_sensitivity": {
+      "leave_one_out": [
+        {
+          "isin": "IN0000000000",
+          "price_sensitivity": 0.0,
+          "price_without_peer": 988.8093631179397,
+          "spread_sensitivity": 0.0,
+          "spread_without_peer": 0.01448208953164265
+        },
+        {
+          "isin": "IN0000000001",
+          "price_sensitivity": 4.686807584192138,
+          "price_without_peer": 993.4961707021318,
+          "spread_sensitivity": 0.0014653594263793444,
+          "spread_without_peer": 0.013016730105263306
+        },
+        {
+          "isin": "IN0000000002",
+          "price_sensitivity": 4.686807584192138,
+          "price_without_peer": 993.4961707021318,
+          "spread_sensitivity": 0.0014653594263793444,
+          "spread_without_peer": 0.013016730105263306
+        },
+        {
+          "isin": "IN0000000003",
+          "price_sensitivity": 0.0,
+          "price_without_peer": 988.8093631179397,
+          "spread_sensitivity": 0.0,
+          "spread_without_peer": 0.01448208953164265
+        },
+        {
+          "isin": "IN0000000004",
+          "price_sensitivity": 4.686807584192138,
+          "price_without_peer": 993.4961707021318,
+          "spread_sensitivity": 0.0014653594263793444,
+          "spread_without_peer": 0.013016730105263306
+        },
+        {
+          "isin": "IN0000000005",
+          "price_sensitivity": 0.0,
+          "price_without_peer": 988.8093631179397,
+          "spread_sensitivity": 0.0,
+          "spread_without_peer": 0.01448208953164265
+        },
+        {
+          "isin": "IN0000000006",
+          "price_sensitivity": 0.0,
+          "price_without_peer": 988.8093631179397,
+          "spread_sensitivity": 0.0,
+          "spread_without_peer": 0.01448208953164265
+        },
+        {
+          "isin": "IN0000000007",
+          "price_sensitivity": 0.0,
+          "price_without_peer": 988.8093631179397,
+          "spread_sensitivity": 0.0,
+          "spread_without_peer": 0.01448208953164265
+        },
+        {
+          "isin": "IN0000000008",
+          "price_sensitivity": 0.0,
+          "price_without_peer": 988.8093631179397,
+          "spread_sensitivity": 0.0,
+          "spread_without_peer": 0.01448208953164265
+        },
+        {
+          "isin": "IN0000000009",
+          "price_sensitivity": 0.0,
+          "price_without_peer": 988.8093631179397,
+          "spread_sensitivity": 0.0,
+          "spread_without_peer": 0.01448208953164265
+        },
+        {
+          "isin": "IN0000000010",
+          "price_sensitivity": 0.0,
+          "price_without_peer": 988.8093631179397,
+          "spread_sensitivity": 0.0,
+          "spread_without_peer": 0.01448208953164265
+        }
+      ],
+      "max_price_sensitivity": 4.686807584192138,
+      "max_spread_sensitivity_bps": 14.653594263793444,
+      "most_influential_peer": "IN0000000001",
+      "relative_price_sensitivity": 0.00473984951903527
+    },
+    "prediction_interval": {
+      "calibration_dataset_version": "synthetic-calibration-v1",
+      "calibration_method": "split_conformal_absolute_residual",
+      "calibration_sample_count": 200,
+      "lower": 0.011659201455242829,
+      "nominal_coverage": 0.9,
+      "quantile": 0.0028228880763998213,
+      "reason": null,
+      "upper": 0.01730497760804247,
+      "valid": true
+    },
+    "price_interval": {
+      "failure": null,
+      "lower": 979.8656844929238,
+      "upper": 997.8652921990567
+    },
+    "rejected_peers": [
+      {
+        "isin": "IN0000000011",
+        "reasons": [
+          "RATING_MISMATCH",
+          "STALE_OBSERVATION",
+          "MISSING_SYNTHETIC_SPREAD"
+        ]
+      },
+      {
+        "isin": "IN0000000012",
+        "reasons": [
+          "SENIORITY_MISMATCH",
+          "RATING_MISMATCH",
+          "STALE_OBSERVATION"
+        ]
+      },
+      {
+        "isin": "IN0000000013",
+        "reasons": [
+          "CURRENCY_MISMATCH",
+          "RATING_MISMATCH",
+          "STALE_OBSERVATION"
+        ]
+      },
+      {
+        "isin": "IN0000000014",
+        "reasons": [
+          "INSTRUMENT_STRUCTURE_MISMATCH",
+          "RATING_MISMATCH",
+          "STALE_OBSERVATION"
+        ]
+      },
+      {
+        "isin": "IN0000000015",
+        "reasons": [
+          "RATING_MISMATCH",
+          "STALE_OBSERVATION"
+        ]
+      }
+    ],
+    "retrospective_calibration_health": {
+      "abstention_percentage": 0.0,
+      "empirical_coverage": 0.95,
+      "nominal_coverage": 0.9,
+      "reasons": [],
+      "status": "HEALTHY"
+    },
+    "selected_peers": [
+      {
+        "contributions": {
+          "instrument_structure": 1.0,
+          "issuer": 0.0,
+          "maturity": 0.8160653320576108,
+          "rating": 1.0,
+          "sector": 0.0,
+          "seniority": 1.0
+        },
+        "isin": "IN0000000000",
+        "issuer": "Synth Bank",
+        "maturity_date": "2031-05-17",
+        "observed_price": 101.07971799887385,
+        "observed_yield": 0.08006267734483881,
+        "rating": "AA",
+        "similarity": 0.6360108886762684,
+        "synthetic_spread": 0.010062677344838808,
+        "trade_date": "2026-06-15",
+        "trade_value": 1601561.1787145422
+      },
+      {
+        "contributions": {
+          "instrument_structure": 1.0,
+          "issuer": 0.0,
+          "maturity": 0.9781843251989534,
+          "rating": 1.0,
+          "sector": 1.0,
+          "seniority": 1.0
+        },
+        "isin": "IN0000000001",
+        "issuer": "Synth Issuer 1",
+        "maturity_date": "2030-07-25",
+        "observed_price": 100.20573170908253,
+        "observed_yield": 0.08448208953164266,
+        "rating": "AA",
+        "similarity": 0.8296973875331589,
+        "synthetic_spread": 0.01448208953164265,
+        "trade_date": "2026-06-12",
+        "trade_value": 5130850.45669279
+      },
+      {
+        "contributions": {
+          "instrument_structure": 1.0,
+          "issuer": 0.0,
+          "maturity": 0.6162941540539558,
+          "rating": 1.0,
+          "sector": 1.0,
+          "seniority": 1.0
+        },
+        "isin": "IN0000000002",
+        "issuer": "Synth Issuer 2",
+        "maturity_date": "2028-07-15",
+        "observed_price": 101.88528446471778,
+        "observed_yield": 0.08502075249409881,
+        "rating": "AA",
+        "similarity": 0.7693823590089927,
+        "synthetic_spread": 0.015020752494098802,
+        "trade_date": "2026-06-09",
+        "trade_value": 2817374.8867051513
+      },
+      {
+        "contributions": {
+          "instrument_structure": 1.0,
+          "issuer": 0.0,
+          "maturity": 0.847657018974816,
+          "rating": 1.0,
+          "sector": 0.0,
+          "seniority": 1.0
+        },
+        "isin": "IN0000000003",
+        "issuer": "Synth Issuer 3",
+        "maturity_date": "2031-03-20",
+        "observed_price": 100.00262324666427,
+        "observed_yield": 0.08301673010526331,
+        "rating": "AA",
+        "similarity": 0.641276169829136,
+        "synthetic_spread": 0.013016730105263306,
+        "trade_date": "2026-06-06",
+        "trade_value": 14483128.516264508
+      },
+      {
+        "contributions": {
+          "instrument_structure": 1.0,
+          "issuer": 0.0,
+          "maturity": 0.7564229789482567,
+          "rating": 1.0,
+          "sector": 1.0,
+          "seniority": 1.0
+        },
+        "isin": "IN0000000004",
+        "issuer": "Synth Bank",
+        "maturity_date": "2029-03-27",
+        "observed_price": 101.1397516477932,
+        "observed_yield": 0.08452109130005787,
+        "rating": "AA",
+        "similarity": 0.7927371631580428,
+        "synthetic_spread": 0.014521091300057862,
+        "trade_date": "2026-06-03",
+        "trade_value": 7586720.8352334965
+      },
+      {
+        "contributions": {
+          "instrument_structure": 1.0,
+          "issuer": 0.0,
+          "maturity": 0.9421462729088246,
+          "rating": 1.0,
+          "sector": 1.0,
+          "seniority": 1.0
+        },
+        "isin": "IN0000000005",
+        "issuer": "Synth Issuer 0",
+        "maturity_date": "2030-09-29",
+        "observed_price": 101.73201912191885,
+        "observed_yield": 0.08159902340639916,
+        "rating": "AA",
+        "similarity": 0.8236910454848041,
+        "synthetic_spread": 0.011599023406399156,
+        "trade_date": "2026-05-31",
+        "trade_value": 14465330.44852361
+      },
+      {
+        "contributions": {
+          "instrument_structure": 1.0,
+          "issuer": 0.0,
+          "maturity": 0.8098442830143637,
+          "rating": 1.0,
+          "sector": 0.0,
+          "seniority": 1.0
+        },
+        "isin": "IN0000000006",
+        "issuer": "Synth Issuer 1",
+        "maturity_date": "2029-07-03",
+        "observed_price": 100.42866017049802,
+        "observed_yield": 0.08471709192917215,
+        "rating": "AA",
+        "similarity": 0.6349740471690607,
+        "synthetic_spread": 0.014717091929172137,
+        "trade_date": "2026-05-28",
+        "trade_value": 14766827.928879682
+      },
+      {
+        "contributions": {
+          "instrument_structure": 1.0,
+          "issuer": 0.0,
+          "maturity": 0.7761539708486087,
+          "rating": 1.0,
+          "sector": 1.0,
+          "seniority": 1.0
+        },
+        "isin": "IN0000000007",
+        "issuer": "Synth Issuer 2",
+        "maturity_date": "2029-05-02",
+        "observed_price": 98.21189220099792,
+        "observed_yield": 0.08012192348764222,
+        "rating": "AA",
+        "similarity": 0.7960256618081014,
+        "synthetic_spread": 0.010121923487642204,
+        "trade_date": "2026-05-25",
+        "trade_value": 3730988.1765431
+      },
+      {
+        "contributions": {
+          "instrument_structure": 1.0,
+          "issuer": 0.0,
+          "maturity": 0.9846755486443677,
+          "rating": 1.0,
+          "sector": 1.0,
+          "seniority": 1.0
+        },
+        "isin": "IN0000000008",
+        "issuer": "Synth Bank",
+        "maturity_date": "2030-05-18",
+        "observed_price": 101.69838296670493,
+        "observed_yield": 0.08224014667355095,
+        "rating": "AA",
+        "similarity": 0.8307792581073946,
+        "synthetic_spread": 0.012240146673550938,
+        "trade_date": "2026-05-22",
+        "trade_value": 115661.41005681532
+      },
+      {
+        "contributions": {
+          "instrument_structure": 1.0,
+          "issuer": 0.0,
+          "maturity": 0.8016589743955924,
+          "rating": 1.0,
+          "sector": 0.0,
+          "seniority": 1.0
+        },
+        "isin": "IN0000000009",
+        "issuer": "Synth Issuer 4",
+        "maturity_date": "2031-06-12",
+        "observed_price": 100.03603223949291,
+        "observed_yield": 0.08656461223090456,
+        "rating": "AA",
+        "similarity": 0.6336098290659321,
+        "synthetic_spread": 0.01656461223090455,
+        "trade_date": "2026-05-19",
+        "trade_value": 12720013.376960142
+      },
+      {
+        "contributions": {
+          "instrument_structure": 1.0,
+          "issuer": 0.0,
+          "maturity": 0.791329841176425,
+          "rating": 1.0,
+          "sector": 1.0,
+          "seniority": 1.0
+        },
+        "isin": "IN0000000010",
+        "issuer": "Synth Issuer 0",
+        "maturity_date": "2029-05-30",
+        "observed_price": 100.72772626850048,
+        "observed_yield": 0.08757009213155002,
+        "rating": "AA",
+        "similarity": 0.7985549735294041,
+        "synthetic_spread": 0.017570092131550016,
+        "trade_date": "2026-05-16",
+        "trade_value": 1573308.3947721836
+      }
+    ],
+    "target_instrument": {
+      "coupon_frequency": "SEMIANNUAL",
+      "coupon_rate": 0.08,
+      "day_count": "ACT/365F",
+      "face_value": 1000,
+      "maturity_date": "2030-06-15",
+      "valuation_date": "2026-06-15"
+    },
+    "target_isin": "IN0000000999",
+    "valuation_data_classification": "SYNTHETIC",
+    "valuation_date": "2026-06-15",
+    "valuation_id": "ca52f5a8-01c8-5ee5-b6f5-0f1389e578f0",
+    "weights": [
+      {
+        "isin": "IN0000000000",
+        "liquidity_weight": 0.8863633951129819,
+        "normalized_weight": 0.1738321835852748,
+        "raw_weight": 0.5637367706159221,
+        "recency_weight": 1.0,
+        "similarity_weight": 0.6360108886762684
+      },
+      {
+        "isin": "IN0000000001",
+        "liquidity_weight": 0.9585984857063113,
+        "normalized_weight": 0.19794620515103906,
+        "raw_weight": 0.6419384037293784,
+        "recency_weight": 0.8071177470053893,
+        "similarity_weight": 0.8296973875331589
+      },
+      {
+        "isin": "IN0000000002",
+        "liquidity_weight": 0.9214063933193808,
+        "normalized_weight": 0.1424036304405844,
+        "raw_weight": 0.46181415370173473,
+        "recency_weight": 0.6514390575310556,
+        "similarity_weight": 0.7693823590089927
+      },
+      {
+        "isin": "IN0000000003",
+        "liquidity_weight": 1.0,
+        "normalized_weight": 0.10397037588738627,
+        "raw_weight": 0.3371753304457923,
+        "recency_weight": 0.5257880244257798,
+        "similarity_weight": 0.641276169829136
+      },
+      {
+        "isin": "IN0000000004",
+        "liquidity_weight": 0.9828648740571864,
+        "normalized_weight": 0.10195873576762782,
+        "raw_weight": 0.3306515931184191,
+        "recency_weight": 0.42437284567695,
+        "similarity_weight": 0.7927371631580428
+      },
+      {
+        "isin": "IN0000000005",
+        "liquidity_weight": 1.0,
+        "normalized_weight": 0.0869966742797792,
+        "raw_weight": 0.28212971384984886,
+        "recency_weight": 0.34251885509304564,
+        "similarity_weight": 0.8236910454848041
+      },
+      {
+        "isin": "IN0000000006",
+        "liquidity_weight": 1.0,
+        "normalized_weight": 0.054129146312627566,
+        "raw_weight": 0.17554050987059153,
+        "recency_weight": 0.2764530466295643,
+        "similarity_weight": 0.6349740471690607
+      },
+      {
+        "isin": "IN0000000007",
+        "liquidity_weight": 0.9388319926282889,
+        "normalized_weight": 0.0514194052001069,
+        "raw_weight": 0.16675283504265478,
+        "recency_weight": 0.22313016014842982,
+        "similarity_weight": 0.7960256618081014
+      },
+      {
+        "isin": "IN0000000008",
+        "liquidity_weight": 0.7233131722913996,
+        "normalized_weight": 0.0333703694894961,
+        "raw_weight": 0.10821991614136399,
+        "recency_weight": 0.1800923121479524,
+        "similarity_weight": 0.8307792581073946
+      },
+      {
+        "isin": "IN0000000009",
+        "liquidity_weight": 1.0,
+        "normalized_weight": 0.028399310671367296,
+        "raw_weight": 0.09209880101253624,
+        "recency_weight": 0.1453557012338466,
+        "similarity_weight": 0.6336098290659321
+      },
+      {
+        "isin": "IN0000000010",
+        "liquidity_weight": 0.8852591567922872,
+        "normalized_weight": 0.0255739632147106,
+        "raw_weight": 0.08293621547611159,
+        "recency_weight": 0.11731916609425078,
+        "similarity_weight": 0.7985549735294041
+      }
+    ]
+  },
+  "fixture_validation": {
+    "curve_fixture": "valid",
+    "synthetic_trade_rows": 2
+  },
+  "public_valuation": {
+    "data_classification": "SYNTHETIC",
+    "decision_reasons": [
+      "STALE_MARKET_EVIDENCE"
+    ],
+    "decision_status": "WARNING",
+    "effective_peer_count": 7.898830761007066,
+    "eligible_peer_count": 11,
+    "estimated_clean_price": 988.8093631179397,
+    "estimated_dirty_price": 988.8093631179397,
+    "estimated_spread": 0.01448208953164265,
+    "fair_value": 988.8093631179397,
+    "price_interval": [
+      979.8656844929238,
+      997.8652921990567,
+      null
+    ],
+    "spread_interval": "PredictionInterval(nominal_coverage=0.9, calibration_sample_count=200, quantile=0.0028228880763998213, lower=0.011659201455242829, upper=0.01730497760804247, calibration_dataset_version='synthetic-calibration-v1', calibration_method='split_conformal_absolute_residual', valid=True, reason=None)",
+    "target_isin": "IN0000000999",
+    "valuation_id": "ca52f5a8-01c8-5ee5-b6f5-0f1389e578f0"
+  },
+  "reconstructed_nss_spot_rates_decimal": [
+    0.060000000000000005,
+    0.06650042041064441,
+    0.07075804132475491,
+    0.0700472333636385
+  ]
+}

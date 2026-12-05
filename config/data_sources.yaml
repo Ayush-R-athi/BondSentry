@@ -1,0 +1,15 @@
+sources:
+  cbm_trades:
+    role: trade_observations
+    preserve_all_rows: true
+  corporate_details:
+    role: instrument_reference_snapshot
+    header_row: 6
+    preamble_rows: 5
+  ebp_issuances:
+    role: primary_issuance_metadata
+    split_isin_mapping: true
+  ccil_nss:
+    role: benchmark_curve_parameters
+    classification: RESTRICTED_PENDING_PERMISSION
+    future_curve_allowed: false

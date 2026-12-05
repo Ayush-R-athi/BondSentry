@@ -1,0 +1,3 @@
+Settlement Date,ISIN,Descriptor,Trade Date,Quantity,Nominal Value,Weighted Average Price (Rs.),Weighted Average Yield (%),is_synthetic
+2026-01-05,IN0000000001,SYNTH A,2026-01-03,10,1000,99.5,7.1,true
+2026-01-05,IN0000000002,SYNTH B,2026-01-03,12,1200,100.2,6.9,true

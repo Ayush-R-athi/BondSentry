@@ -1,0 +1,17 @@
+# Local or restricted source data and Phase A reports.
+data/incoming/
+data/private/
+data/processed/
+reports/private/
+.venv/
+.agents/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.duckdb
+data/sample/generated/
+.env
+.env.*
+!.env.example
+*.xls
+*.xlsx
