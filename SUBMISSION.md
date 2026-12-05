@@ -3,7 +3,8 @@
 Candidate Name: Ayush Rathi
 Institution & Roll Identifier: Vellore Institute of Technology - Chennai | 23BCE1509
 GitHub Repository Link: https://github.com/Ayush-R-athi/BondSentry
-Target Commit Hash: [ACTUAL SHA TO BE RECORDED AT FREEZE]
+Target Commit Hash: 55e770c444efc24e4812185456e5d774282a075b
+Final Submission Commit SHA: To be recorded after metadata commit.
 
 ## 1. Problem Definition
 
